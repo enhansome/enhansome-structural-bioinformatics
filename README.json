@@ -115,7 +115,7 @@
                         "open_issues": 311,
                         "owner": "google-deepmind",
                         "repo": "alphafold",
-                        "stars": 14960,
+                        "stars": 14961,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:31:51.165Z"
@@ -143,7 +143,7 @@
                         "open_issues": 360,
                         "owner": "google-deepmind",
                         "repo": "deepmind-research",
-                        "stars": 15315,
+                        "stars": 15318,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:31:51.165Z"
@@ -279,7 +279,7 @@
                 "open_issues": 27,
                 "owner": "gnina",
                 "repo": "gnina",
-                "stars": 1036,
+                "stars": 1037,
                 "topics": [
                   "cheminformatics",
                   "computational-chemistry",
@@ -505,7 +505,7 @@
                 "open_issues": 4,
                 "owner": "google",
                 "repo": "deepvariant",
-                "stars": 3839,
+                "stars": 3840,
                 "topics": [
                   "bioinformatics",
                   "deep-learning",
@@ -598,8 +598,8 @@
                 "id": 97612481,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-05-19T22:40:40Z",
-                "open_issues": 84,
+                "last_commit": "2026-11-29T15:04:00Z",
+                "open_issues": 83,
                 "owner": "lh3",
                 "repo": "minimap2",
                 "stars": 2273,
@@ -666,8 +666,8 @@
                 "id": 24727800,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T19:42:05Z",
-                "open_issues": 402,
+                "last_commit": "2026-11-30T06:23:23Z",
+                "open_issues": 401,
                 "owner": "vgteam",
                 "repo": "vg",
                 "stars": 1355,
@@ -865,7 +865,7 @@
                 "open_issues": 15,
                 "owner": "DSPsleeporg",
                 "repo": "smiles-transformer",
-                "stars": 359,
+                "stars": 358,
                 "topics": [
                   "cheminformatics",
                   "chemistry",
@@ -1003,11 +1003,11 @@
             "id": 263727855,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T03:17:36Z",
-            "open_issues": 2879,
+            "last_commit": "2026-11-30T15:10:41Z",
+            "open_issues": 2881,
             "owner": "pola-rs",
             "repo": "polars",
-            "stars": 40580,
+            "stars": 40594,
             "topics": [
               "arrow",
               "dataframe",
@@ -1033,11 +1033,11 @@
             "id": 154739597,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T08:06:12Z",
-            "open_issues": 2691,
+            "last_commit": "2026-11-30T14:59:46Z",
+            "open_issues": 2696,
             "owner": "jax-ml",
             "repo": "jax",
-            "stars": 36694,
+            "stars": 36699,
             "topics": [
               "jax"
             ]
@@ -1060,7 +1060,7 @@
             "open_issues": 101,
             "owner": "spotify",
             "repo": "annoy",
-            "stars": 14342,
+            "stars": 14343,
             "topics": [
               "approximate-nearest-neighbor-search",
               "c-plus-plus",
@@ -1087,11 +1087,11 @@
                 "id": 154739597,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T08:06:12Z",
-                "open_issues": 2691,
+                "last_commit": "2026-11-30T14:59:46Z",
+                "open_issues": 2696,
                 "owner": "jax-ml",
                 "repo": "jax",
-                "stars": 36694,
+                "stars": 36699,
                 "topics": [
                   "jax"
                 ]
@@ -1161,17 +1161,24 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Python implementation of algorithms from Russell And Norvig's \"Artificial Intelligence - A Modern Approach\"",
-                "homepage": null,
+                "description": "Python implementations of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
+                "homepage": "https://aimacode.github.io/aima-python/",
                 "id": 50881110,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-20T00:43:40Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T15:02:48Z",
+                "open_issues": 1,
                 "owner": "aimacode",
                 "repo": "aima-python",
-                "stars": 8893,
-                "topics": []
+                "stars": 8895,
+                "topics": [
+                  "aima",
+                  "aimacode",
+                  "algorithms",
+                  "artificial-intelligence",
+                  "python",
+                  "russell-norvig"
+                ]
               },
               "first_seen": "2026-08-28T16:31:51.165Z"
             }
@@ -1185,7 +1192,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:11:17.328Z",
+    "last_updated": "2026-11-30T15:11:08.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "Structural Bioinformatics is awesome. Throw your textbook in the garbage, light the garbage can on fire, and blend the ashes into your cold brew almond milk latte and read this.",
