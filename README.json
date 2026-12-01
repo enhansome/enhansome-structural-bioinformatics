@@ -115,7 +115,7 @@
                         "open_issues": 311,
                         "owner": "google-deepmind",
                         "repo": "alphafold",
-                        "stars": 14961,
+                        "stars": 14964,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:31:51.165Z"
@@ -140,10 +140,10 @@
                         "language": "Jupyter Notebook",
                         "license": "Apache-2.0",
                         "last_commit": "2026-06-17T13:51:27Z",
-                        "open_issues": 360,
+                        "open_issues": 359,
                         "owner": "google-deepmind",
                         "repo": "deepmind-research",
-                        "stars": 15318,
+                        "stars": 15325,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:31:51.165Z"
@@ -279,7 +279,7 @@
                 "open_issues": 27,
                 "owner": "gnina",
                 "repo": "gnina",
-                "stars": 1037,
+                "stars": 1039,
                 "topics": [
                   "cheminformatics",
                   "computational-chemistry",
@@ -501,11 +501,11 @@
                 "id": 111751293,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-10-26T22:57:17Z",
+                "last_commit": "2026-12-01T19:11:14Z",
                 "open_issues": 4,
                 "owner": "google",
                 "repo": "deepvariant",
-                "stars": 3840,
+                "stars": 3842,
                 "topics": [
                   "bioinformatics",
                   "deep-learning",
@@ -535,7 +535,7 @@
                 "id": 206987038,
                 "language": "HTML",
                 "license": "MIT",
-                "last_commit": "2026-11-10T10:40:15Z",
+                "last_commit": "2026-12-01T19:46:31Z",
                 "open_issues": 1,
                 "owner": "biowasm",
                 "repo": "biowasm",
@@ -602,7 +602,7 @@
                 "open_issues": 83,
                 "owner": "lh3",
                 "repo": "minimap2",
-                "stars": 2273,
+                "stars": 2275,
                 "topics": [
                   "bioinformatics",
                   "genomics",
@@ -666,8 +666,8 @@
                 "id": 24727800,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T06:23:23Z",
-                "open_issues": 401,
+                "last_commit": "2026-12-01T17:36:15Z",
+                "open_issues": 394,
                 "owner": "vgteam",
                 "repo": "vg",
                 "stars": 1355,
@@ -1003,11 +1003,11 @@
             "id": 263727855,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:10:41Z",
-            "open_issues": 2881,
+            "last_commit": "2026-12-01T22:24:29Z",
+            "open_issues": 2893,
             "owner": "pola-rs",
             "repo": "polars",
-            "stars": 40594,
+            "stars": 40632,
             "topics": [
               "arrow",
               "dataframe",
@@ -1033,11 +1033,11 @@
             "id": 154739597,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T14:59:46Z",
-            "open_issues": 2696,
+            "last_commit": "2026-12-01T22:27:09Z",
+            "open_issues": 2681,
             "owner": "jax-ml",
             "repo": "jax",
-            "stars": 36699,
+            "stars": 36708,
             "topics": [
               "jax"
             ]
@@ -1087,11 +1087,11 @@
                 "id": 154739597,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T14:59:46Z",
-                "open_issues": 2696,
+                "last_commit": "2026-12-01T22:27:09Z",
+                "open_issues": 2681,
                 "owner": "jax-ml",
                 "repo": "jax",
-                "stars": 36699,
+                "stars": 36708,
                 "topics": [
                   "jax"
                 ]
@@ -1139,7 +1139,7 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-26T02:58:15Z",
-                "open_issues": 20,
+                "open_issues": 21,
                 "owner": "jax-md",
                 "repo": "jax-md",
                 "stars": 1477,
@@ -1166,11 +1166,11 @@
                 "id": 50881110,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-30T15:02:48Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T20:55:08Z",
+                "open_issues": 2,
                 "owner": "aimacode",
                 "repo": "aima-python",
-                "stars": 8895,
+                "stars": 8896,
                 "topics": [
                   "aima",
                   "aimacode",
@@ -1192,7 +1192,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:11:08.409Z",
+    "last_updated": "2026-12-01T22:27:20.960Z",
     "original_repository_info": {
       "archived": false,
       "description": "Structural Bioinformatics is awesome. Throw your textbook in the garbage, light the garbage can on fire, and blend the ashes into your cold brew almond milk latte and read this.",
